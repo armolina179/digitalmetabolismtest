@@ -14,7 +14,7 @@ export const testSections: Section[] = [
   {
     id: 'origins',
     name: 'Origins',
-    result: 'Metals, minerals and chemical compounds are extracted from the earth, refined, and shipped through global supply chains. Devices feel seamless, but these origins stay present in every one of them.',
+    result: 'Metals, minerals and chemical compounds are extracted from the earth, refined, and shipped through global supply chains. These origins stay present in every device, though they may feel seamless.',
     qs: [
       { q: 'How many personal digital devices have you had in your life?', a: ['A few, replaced over time', 'Hundreds', 'Thousands'] },
       { q: 'Your phone contains dozens of elements. How many could you name?', a: ['None of them', 'A few', 'Probably all of them'] },
@@ -24,7 +24,7 @@ export const testSections: Section[] = [
   {
     id: 'data',
     name: 'Data',
-    result: 'Information moves through physical systems: servers, cables, data centers and transfer stations, kept running by energy and constant maintenance. Every interaction leaves a trace in that flow.',
+    result: 'All digital information leaves a trace in physical systems, flowing through servers, cables, data centers and transfer stations. All of which are kept running by unclean energy and constant maintenance.',
     qs: [
       { q: 'When you send a photo, where do you picture it going?', a: ['Only to the receiver', 'Into "the cloud"', 'To a building full of servers'] },
       { q: 'How much do you trust the companies that hold your data?', a: ['Completely', 'Enough to keep using them', 'Very little'] },
@@ -34,7 +34,7 @@ export const testSections: Section[] = [
   {
     id: 'afterlives',
     name: 'Afterlives',
-    result: 'Replaced devices live on as electronic waste. Some are dismantled and recycled, often far from where they were used; many pile up and leach into soil and water. Their timelines stretch long past the moment of use.',
+    result: 'Replaced devices live on as electronic waste. Some are dismantled and recycled, often far from where they were used, and many pile up and leach into soil and water. Their timelines stretch long past the brief moments of use.',
     qs: [
       { q: 'Where is the last device you stopped using?', a: ['In a drawer', 'Recycled', 'Sold or given away', "I've lost track of it"] },
       { q: 'When a device starts to slow down, you…', a: ['Repair it', 'Replace it', 'Keep using it'] },

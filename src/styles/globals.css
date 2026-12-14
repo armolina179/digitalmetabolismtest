@@ -130,7 +130,6 @@ blockquote { font-style: italic; font-size: 20px; line-height: 1.4; letter-spaci
   .win.modal { max-height: calc(100% - 180px); }
   .win:not(.modal) { transform: none !important; }
   .tb { cursor: default; }
-  .o1 { order: 1; } .o2 { order: 2; }
   .win.dock { left: 12px; right: 12px; bottom: 76px; width: auto !important; }
   .win.dock .bd { padding: 12px 16px 14px; }
   .bar { bottom: 12px; left: 12px; right: 12px; transform: none; max-width: none; }

@@ -17,7 +17,7 @@ export function ResourcesPage() {
         <p>Digital metabolism, or <a href="https://hdl.handle.net/10161/14457" target="_blank" rel="noopener noreferrer">digital–environmental metabolism</a>, describes how phones, computers, networks and the internet are embedded in physical, ecological and human systems. Running on exchanges of energy and resources that resemble the metabolism of a living body, they take in materials, consume power, and leave waste behind.</p>
         <p>Human labor is part of that metabolism too, in the mines and factories where devices begin. As we keep expanding the <a href="https://anthropocene.univie.ac.at/resources/technosphere/" target="_blank" rel="noopener noreferrer">technosphere</a>, with data centers, mines, wires and labor, grounding it in its physical and ecological realities becomes a more urgent project.</p>
       </Window>
-      <Window title="About the Test">
+      <Window title="About">
         <h2>About the test</h2>
         <p>The test invites you to locate yourself in this system. Your habits, your devices, and the flows of energy, materials and labor they connect to are all "here." Where is here, exactly?</p>
         <div className="btns">
