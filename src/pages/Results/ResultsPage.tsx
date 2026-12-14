@@ -3,14 +3,13 @@ import { Navigate, useNavigate } from 'react-router-dom';
 import { Window } from '../../components/Window';
 import { ContourMap } from '../../components/ContourMap';
 import { useTest } from '../../app/testState';
-import { qid, testSections } from '../Test/testData';
+import { testSections } from '../Test/testData';
 
 const VIDEO = 'https://res.cloudinary.com/drms0y8jz/video/upload/v1767085255/metabolisms_rwwqnz.mp4';
 
 export function ResultsPage() {
   const navigate = useNavigate();
-  const { done, answers, reset } = useTest();
-  const picks = (si: number) => testSections[si].qs.map((q, i) => q.a[answers[qid(si, i)]]).filter(Boolean);
+  const { done, reset } = useTest();
   const [open, setOpen] = useState(0); // one section is always open
   const [leaving, setLeaving] = useState(false);
   if (!done && !leaving) return <Navigate to="/test" replace state={{ bounced: true }} />;
@@ -30,10 +29,7 @@ export function ResultsPage() {
                 {open === si && (
                   <div className="acc-p" id={`acc-${s.id}`}>
                     {testSections.map((t, ti) => (
-                      <div key={t.id} aria-hidden={ti === si ? undefined : true}>
-                        <p>{t.result}</p>
-                        {picks(ti).length > 0 && <div className="ans"><b>Your answers</b><ul>{picks(ti).map((p) => <li key={p}>{p}</li>)}</ul></div>}
-                      </div>
+                      <p key={t.id} aria-hidden={ti === si ? undefined : true}>{t.result}</p>
                     ))}
                   </div>
                 )}
