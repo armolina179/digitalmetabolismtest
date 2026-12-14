@@ -12,7 +12,7 @@ export function ResultsPage() {
   const { done, answers, reset } = useTest();
   const picks = (si: number) => testSections[si].qs.map((q, i) => q.a[answers[qid(si, i)]]).filter(Boolean);
   const [open, setOpen] = useState(0); // one section is always open
-  const [leaving, setLeaving] = useState(false); // Begin again clears the test, so skip the lock on the way out
+  const [leaving, setLeaving] = useState(false);
   if (!done && !leaving) return <Navigate to="/test" replace state={{ bounced: true }} />;
 
   return (
@@ -28,8 +28,6 @@ export function ResultsPage() {
                   {s.name}
                 </button>
                 {open === si && (
-                  // All four texts share one grid cell with only this one visible,
-                  // so the window is the same height whichever section is open.
                   <div className="acc-p" id={`acc-${s.id}`}>
                     {testSections.map((t, ti) => (
                       <div key={t.id} aria-hidden={ti === si ? undefined : true}>

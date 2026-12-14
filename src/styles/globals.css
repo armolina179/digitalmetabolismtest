@@ -10,7 +10,6 @@
   --blue: light-dark(#007aff, #0a84ff);
   --bar: light-dark(rgb(249 249 249 / .82), rgb(30 30 30 / .78));
   --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "Segoe UI", Roboto, system-ui, sans-serif;
-  --font-heading: var(--font-body);
 }
 :root[data-theme=light] { color-scheme: light; }
 :root[data-theme=dark] { color-scheme: dark; }
