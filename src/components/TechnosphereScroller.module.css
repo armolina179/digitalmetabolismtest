@@ -2,8 +2,6 @@
   padding: 2rem 0;
   width: 100%;
   margin: 0 auto;
-  border: 0.0625rem solid black;
-  max-width: 75rem;
 }
 
 .scrollContainer {
@@ -48,7 +46,7 @@
 }
 
 .stage:focus-visible {
-  outline: 0.125rem solid #000;
+  outline: 0.125rem solid var(--blue);
   outline-offset: 0.25rem;
 }
 
@@ -96,7 +94,7 @@
   font-family: var(--font-body);
   font-size: 0.9rem;
   line-height: 1.4;
-  color: #000;
+  color: var(--ink);
   margin: 0;
   padding: 0;
 }
@@ -123,7 +121,7 @@
   height: auto;
   max-width: 100%;
   object-fit: contain;
-  border: 0.0625rem solid #000;
+  border-radius: 8px;
   display: block;
 }
 
@@ -168,8 +166,7 @@
 /* Responsive */
 @media (max-width: 768px) {
   .wrapper {
-    padding: 2rem 0;
-    margin: 2rem 0;
+    padding: 1rem 0 2rem;
   }
 
   .scrollContainer {
