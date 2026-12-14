@@ -24,7 +24,7 @@ export const testSections: Section[] = [
   {
     id: 'data',
     name: 'Data',
-    result: 'All digital information leaves a trace in physical systems, flowing through servers, cables, data centers and transfer stations. All of which are kept running by unclean energy and constant maintenance.',
+    result: 'All digital information leaves traces in physical systems, flowing through servers, cables, data centers and transfer stations. This infrastructure is kept running by unclean energy and constant maintenance.',
     qs: [
       { q: 'When you send a photo, where do you picture it going?', a: ['Only to the receiver', 'Into "the cloud"', 'To a building full of servers'] },
       { q: 'How much do you trust the companies that hold your data?', a: ['Completely', 'Enough to keep using them', 'Very little'] },

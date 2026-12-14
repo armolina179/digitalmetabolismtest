@@ -40,12 +40,12 @@ export function ResultsPage() {
       </div>
       <div className="col">
         <Window title="Reflect" width={460}>
-          <h2>Reflecting on Your Digital Metabolism</h2>
+          <h2>Your Digital Metabolism</h2>      
           <p>Inspired by permaculture, your digital metabolism can be reframed through three kinds of care.</p>
-          <video className="vid" src={VIDEO} autoPlay muted loop playsInline aria-hidden="true" style={{ marginBottom: 14 }} />
           <p><b>Earth care:</b> Attending to the material and energy costs of digital systems.</p>
           <p><b>People care:</b> Recognizing the labor and bodies behind technological infrastructure.</p>
           <p><b>Fair share:</b> Practicing balance, restraint and reciprocity in digital life.</p>
+          <video className="vid" src={VIDEO} autoPlay muted loop playsInline aria-hidden="true" style={{ marginBottom: 14, width: '50%', margin: '0 auto 14px', border: '1px solid var(--sep)' }} />    
           <p>"You are here" can mark a starting point — your digital life happens in the present, alongside the systems that sustain it, and it can always be reimagined.</p>
           <div className="btns">
             <button type="button" className="btn pri" onClick={() => { setLeaving(true); reset(); navigate('/'); }}>Begin again</button>
